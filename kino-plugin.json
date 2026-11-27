@@ -1,11 +1,11 @@
 {
   "id": "theme-vix-premium",
   "name": "ViX Premium",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "ViX Premium: tema oscuro inspirado en la identidad visual de ViX (fondo azul abisal #090D18, acentos naranja intenso y bermellón, resplandor cálido al enfocar y logotipo propio). No oficial. / ViX Premium: dark theme inspired by ViX's visual identity (abyssal blue background #090D18, deep orange & vermilion accents, warm focus glow and custom wordmark). Unofficial.",
+  "description": "ViX Premium: tema oscuro inspirado en la identidad visual de ViX (fondo azul abisal #090D18, acentos naranja intenso #FF5900 y bermellón, resplandor cálido al enfocar y logotipo propio). No oficial. / ViX Premium: dark theme inspired by ViX's visual identity (abyssal blue background #090D18, vibrant orange #FF5900 & vermilion accents, warm focus glow and custom wordmark). Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,7 +19,7 @@
         "en": "ViX Premium"
       },
       "colors": {
-        "accent": "#CC4200",
+        "accent": "#C23B00",
         "onAccent": "#FFFFFF",
         "background": "#090D18",
         "surface": "#12182B",
@@ -88,10 +88,10 @@
       "adjustable": {
         "colors.accent": {
           "swatches": [
-            "#CC4200",
             "#C23B00",
-            "#B84500",
-            "#B82519"
+            "#B34700",
+            "#B82519",
+            "#9E2A2B"
           ]
         },
         "shape.cardRadius": {
@@ -116,8 +116,8 @@
           "fill": {
             "type": "gradient",
             "colors": [
-              "#FF5900",
-              "#CC4200"
+              "#E04800",
+              "#B53000"
             ],
             "angle": 180
           },
@@ -179,8 +179,8 @@
           "fill": {
             "type": "gradient",
             "colors": [
-              "#F55200",
-              "#B83B00"
+              "#D94400",
+              "#9E2B00"
             ],
             "angle": 180
           },
@@ -324,8 +324,8 @@
             "fill": {
               "type": "gradient",
               "colors": [
-                "#F55200",
-                "#B83B00"
+                "#D94400",
+                "#9E2B00"
               ],
               "angle": 180
             },
@@ -389,8 +389,8 @@
             "fill": {
               "type": "gradient",
               "colors": [
-                "#FF5900",
-                "#CC4200"
+                "#E04800",
+                "#B53000"
               ],
               "angle": 180
             },
@@ -492,7 +492,7 @@
             },
             {
               "d": "M 64 14 Q 64 20 58 20 Q 52 20 52 14 Q 52 8 58 8 Q 64 8 64 14 Z M 135 45 Q 135 50 130 50 Q 125 50 125 45 Q 125 40 130 40 Q 135 40 135 45 Z",
-              "fill": "accent"
+              "fill": "#FF5900"
             }
           ]
         },
@@ -508,7 +508,7 @@
             },
             {
               "d": "M 46.0 32.0 Q 46.0 37.8 41.9 41.9 Q 37.8 46.0 32.0 46.0 Q 26.2 46.0 22.1 41.9 Q 18.0 37.8 18.0 32.0 Q 18.0 26.2 22.1 22.1 Q 26.2 18.0 32.0 18.0 Q 37.8 18.0 41.9 22.1 Q 46.0 26.2 46.0 32.0 Z",
-              "fill": "accent"
+              "fill": "#FF5900"
             }
           ]
         }
