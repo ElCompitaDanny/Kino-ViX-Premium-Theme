@@ -1,11 +1,11 @@
 {
   "id": "theme-vix-premium",
   "name": "ViX Premium",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "ViX Premium: tema azul abisal profundo inspirado en ViX Premium con acentos naranja vibrante #FF5900, bordes luminosos y logotipo KINO con insignia Premium. No oficial. / ViX Premium: deep abyssal blue theme inspired by ViX Premium with #FF5900 orange accents and KINO Premium logo. Unofficial.",
+  "description": "ViX Premium: tema azul abisal profundo inspirado en ViX Premium con acentos naranja vibrante #C83E00/#FF5900, bordes luminosos y logotipo KINO con insignia Premium. No oficial. / ViX Premium: deep abyssal blue theme inspired by ViX Premium with orange accents and KINO Premium logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,7 +19,7 @@
         "en": "ViX Premium"
       },
       "colors": {
-        "accent": "#FF5900",
+        "accent": "#C83E00",
         "onAccent": "#FFFFFF",
         "background": "#080C17",
         "surface": "#111729",
@@ -194,8 +194,8 @@
         },
         "hero": {
           "stroke": {
-            "width": 1,
-            "color": "#4D2C26"
+            "width": 1.5,
+            "color": "#5C352D"
           }
         },
         "progress": {
@@ -219,6 +219,30 @@
           "railItemRadius": 10
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#FF6A1A",
+                "#D94300"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#FF9E6D"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "solid",
+              "color": "#1A2238"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#45537A"
+            }
+          },
           "rail": {
             "fill": {
               "type": "solid",
@@ -257,8 +281,8 @@
           },
           "hero": {
             "stroke": {
-              "width": 1,
-              "color": "#4D2C26"
+              "width": 1.5,
+              "color": "#5C352D"
             }
           },
           "cardFocus": {
@@ -312,6 +336,16 @@
             "stroke": {
               "width": 1,
               "color": "#45537A"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "solid",
+              "color": "#2B140A"
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#FF5900"
             }
           },
           "card": {

@@ -1,23 +1,39 @@
-# ViX Premium
+# ViX Premium — Tema para Kino TV (`v1.3.0`)
 
-**ES** — Tema oscuro para Kino, en teléfono y Android TV, inspirado en la identidad visual de ViX: fondo azul abisal (`#090D18`), superficies elevadas en azul noche, acentos en naranja intenso y bermellón, resplandor cálido al enfocar, héroe enmarcado, riel flotante y logotipo propio. Proyecto independiente y no oficial, sin relación con TelevisaUnivision ni ViX.
+Tema visual azul abisal profundo y naranja vibrante inspirado en **ViX Premium** diseñado para **Kino TV** en **Móvil** y **Android TV**.
 
-**EN** — A dark Kino theme for phone and Android TV, inspired by ViX's visual identity: abyssal blue background (`#090D18`), midnight-blue elevated surfaces, deep orange and vermilion accents, warm focus glow, a framed hero, a floating rail, and its own wordmark. Independent, unofficial project, not affiliated with TelevisaUnivision or ViX.
+> **Aviso:** Este tema es una creación independiente inspirada en la estética de ViX Premium. No es un producto oficial ni está afiliado a TelevisaUnivision.
 
-## Instalar / Install
+---
 
-En Kino: **Plugins ▸ Agregar**, escribe / type: `ElCompitaDanny/Kino-ViX-Premium` (o el nombre de tu repositorio).
-Luego activa el tema en **Ajustes ▸ App ▸ Apariencia**.
-Requiere Kino 0.9.87 o posterior (`apiVersion` 26); recomendado 0.9.93.
+## Características principales
 
-## Personalizable / Adjustable
+- **Paleta Azul Abisal & Naranja ViX:** Fondo degradado nocturno (`#070B14` → `#0D1426` → `#1A111D`), tarjetas azul marino (`#111729` / `#1C2540`), acento naranja calibrado de alto contraste (`#C83E00`, ratio `4.95:1` sobre blanco) y destellos `#FF5900` en bordes, favoritos y foco.
+- **Logotipo `KINO` con insignia `P+`:** Tipografía geométrica `KINO` con diagonal inferior y punto de la `I` en `#FF5900`, acompañada de la cápsula `★P+` e isotipo `K` + destello para el riel lateral contraído.
+- **Optimizado para Móvil y Android TV (`apiVersion: 26`):** Paridad completa entre `tv.surfaces` y `phone.surfaces`, marco reforzado en el banner principal (`width: 1.5`, `#5C352D`) y foco naranja luminoso.
+- **Personalización segura (`adjustable`):** Permite ajustar el radio de tarjetas (`6` a `18`), la escala tipográfica (`0.9` a `1.12`) y el fondo.
 
-Acento (4 tonos cálidos: naranja quemado, rojo bermellón, ámbar oscuro y carmesí), redondeo de tarjetas, escala tipográfica y fondo.
+---
 
-> **Nota sobre el color de acento.** Kino descarta el tema si el acento no tiene contraste suficiente con el texto blanco y vuelve al tema por defecto. Todos los swatches incluidos cumplen con un contraste de 4.5:1 o más sobre blanco.
+## Instalación en Kino TV
 
-## Archivos / Files
+1. Abre **Kino TV** en tu teléfono o Android TV.
+2. Ve a **Plugins** → **Instalar desde URL / GitHub** (o pega el enlace del manifiesto).
+3. Introduce la URL del repositorio o del archivo `kino-plugin.json`:
+   ```text
+   https://raw.githubusercontent.com/ElCompitaDanny/kino-theme-vix-premium/main/kino-plugin.json
+   ```
+4. Activa **ViX Premium** dentro de **Ajustes → Apariencia / Temas**.
 
-* `kino-plugin.json`: el tema, como datos (no ejecuta código).
-* `plugin.js`: entrada mínima que no hace nada.
-* `icon.png`: icono del plugin.
+---
+
+## Archivos del repositorio
+
+- `kino-plugin.json` — Manifiesto completo del tema (`apiVersion: 26`).
+- `plugin.js` — Punto de entrada del plugin.
+- `icon.png` — Ícono del tema en `256×256 px`.
+- `README.md` — Documentación e instrucciones de instalación.
+
+---
+
+**Autor:** [ElCompitaDanny](https://github.com/ElCompitaDanny)
